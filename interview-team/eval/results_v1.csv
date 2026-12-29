@@ -1,0 +1,11 @@
+id,system,questions,format_issues,statements,conflicts,invalid_conflicts,dropped_conflicts,follow_ups,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,7,1,10,0,0,0,2,3,approved,7,3227,21.32
+R1,solo,5,0,10,5,0,0,4,1,single call,1,1383,3.82
+R2,team,7,0,12,1,0,0,1,1,approved,5,3486,26.05
+R2,solo,5,0,10,3,0,0,3,1,single call,1,1233,3.24
+R3,team,7,0,11,0,0,0,2,3,approved,7,4092,28.89
+R3,solo,6,0,10,4,0,0,4,1,single call,1,1435,8.68
+R4,team,6,0,11,0,0,0,2,2,approved,6,3505,14.7
+R4,solo,6,0,9,3,0,0,3,1,single call,1,1263,3.46
+R5,team,7,0,12,0,0,0,2,2,approved,6,3724,14.59
+R5,solo,5,0,8,4,0,0,3,1,single call,1,1171,4.92
